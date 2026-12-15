@@ -10,8 +10,11 @@
     "bootstrap": "^4.4.1",
     "react": "^16.12.0",
     "react-dom": "^16.12.0",
-    "react-scripts": "3.4.0",
+    "react-scripts": "5.0.1",
     "reactstrap": "^8.4.1"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0"
   },
   "scripts": {
     "start": "react-scripts start",
@@ -35,9 +38,6 @@
     ]
   },
   "overrides": {
-    "cross-spawn@^6.0.0": "6.0.10",
-    "react-dev-utils": {
-      "cross-spawn": "7.1.2"
-    }
+    "webpack-dev-middleware": "^7.4.6"
   }
 }
