@@ -38,6 +38,7 @@
     ]
   },
   "overrides": {
-    "webpack-dev-middleware": "^7.4.6"
+    "webpack-dev-middleware": "^7.4.6",
+    "underscore": "^1.13.8"
   }
 }
